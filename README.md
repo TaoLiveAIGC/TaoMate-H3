@@ -18,8 +18,7 @@ Developed by the **[Alibaba TaoLive AIGC Team](https://github.com/TaoLiveAIGC)**
 
 ## 🔥 News
 
-- **2026/12/01** — We’ve released the latest **Taomate-F1** weights for streaming audio-visual generation from first and last frames.  
-  [Weights](https://huggingface.co/TaoLiveAIGC/TaoMate-H3-FL2VA) · [Paper](https://arxiv.org/abs/2611.38003) · [Demo](https://gatswei.github.io/Taomate-F1-Demo/)
+- **2026/12/01** — We’ve released the [latest Taomate-F1 weights](https://huggingface.co/TaoLiveAIGC/TaoMate-H3-FL2VA) for streaming audio-visual generation from first and last frames. Our [paper](https://arxiv.org/abs/2611.38003) and [demo](https://gatswei.github.io/Taomate-F1-Demo/) are now available.
 - **2026/11/10:** Introducing [TaoMate-R1](https://huggingface.co/TaoLiveAIGC/TaoMate-R1)
   for Ref2AV, with inference code and opening/continuation LoRA weights. Image
   and video references guide three-step generation of video and sound together. Our technical report is released on [arxiv](https://arxiv.org/abs/2611.14307). 
