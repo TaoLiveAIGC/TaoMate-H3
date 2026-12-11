@@ -17,8 +17,8 @@ generation (Ref2AV) with [TaoMate-R1](https://huggingface.co/TaoLiveAIGC/TaoMate
 Developed by the **[Alibaba TaoLive AIGC Team](https://github.com/TaoLiveAIGC)**. Powered by [MiniMax H3](https://github.com/MiniMax-AI/MiniMax-H3).
 
 ## 🔥 News
-
-- **2026/12/01** — We’ve released the [latest Taomate-F1 weights](https://huggingface.co/TaoLiveAIGC/TaoMate-H3-FL2VA) for streaming audio-visual generation from first and last frames. Our [paper](https://arxiv.org/abs/2611.38003) and [demo](https://gatswei.github.io/Taomate-F1-Demo/) are now available.
+- **2026/12/04:** We introduce [TaoMate-RefVSR](https://github.com/TaoLiveAIGC/TaoMate-RefVSR/), built on H3-Ref2VA for reference-based video super-resolution to 2K in two steps. Explore the [interactive demos](https://taoliveaigc.github.io/TaoMate-RefVSR/).
+- **2026/12/01:** We’ve released the [latest Taomate-F1 weights](https://huggingface.co/TaoLiveAIGC/TaoMate-H3-FL2VA) for streaming audio-visual generation from first and last frames. Our [paper](https://arxiv.org/abs/2611.38003) and [demo](https://gatswei.github.io/Taomate-F1-Demo/) are now available.
 - **2026/11/10:** Introducing [TaoMate-R1](https://huggingface.co/TaoLiveAIGC/TaoMate-R1)
   for Ref2AV, with inference code and opening/continuation LoRA weights. Image
   and video references guide three-step generation of video and sound together. Our technical report is released on [arxiv](https://arxiv.org/abs/2611.14307). 
